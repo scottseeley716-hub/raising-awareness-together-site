@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Services and Pricing | Raising Awareness Together</title>
-<meta name="description" content="Free where it heals, paid where it teaches. Seven free healing programs kept free by donations, two paid courses for real skills, and a course-building service.">
+<meta name="description" content="Free where it heals, paid where it teaches. Ten free programs kept free by donations, three paid courses for real skills, and a course-building service.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -104,7 +104,7 @@
   @media(max-width:660px){.w3,.w4,.w6{grid-column:span 12}}
 
   /* COURSES: prize tiers */
-  .tiers{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .tier{position:relative;border-radius:22px;padding:44px 38px;background:linear-gradient(170deg,rgba(26,16,64,.96),rgba(9,4,24,.98));border:1px solid rgba(139,92,255,.45);overflow:hidden;transition:.3s}
   .tier:hover{transform:translateY(-4px);box-shadow:0 30px 70px rgba(139,92,255,.3)}
   .tier.vip{border-color:rgba(255,203,107,.6);background:linear-gradient(170deg,rgba(58,30,10,.55),rgba(26,16,64,.97) 45%,rgba(9,4,24,.98))}
@@ -115,7 +115,9 @@
   .tier ul{list-style:none;margin:22px 0 28px;display:grid;gap:11px;font-size:14px;color:#C6BCE4}
   .tier li:before{content:"✦";color:var(--gold);margin-right:11px}
   .tier .btn{width:100%;justify-content:center}
-  @media(max-width:860px){.tiers{grid-template-columns:1fr}}
+  @media(max-width:1100px){.tiers{grid-template-columns:1fr 1fr}.tiers>.tier:nth-child(3):last-child{grid-column:1/-1}}
+  @media(max-width:860px){.tiers{grid-template-columns:1fr}.tiers>.tier:nth-child(3):last-child{grid-column:auto}}
+  @media(min-width:1101px){.tier{padding:40px 30px}}
 
   /* STORY band with islands art */
   .band{position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(139,92,255,.4);padding:70px 56px}
@@ -260,6 +262,7 @@
   .gw h3{font-size:18px;margin-bottom:6px}
   .gw p{font-size:13px;color:#BDB2DE}
   .gw .tagfree{display:inline-block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#6CFFC6;border:1px solid rgba(59,240,176,.42);background:rgba(59,240,176,.12);border-radius:999px;padding:5px 11px;margin-bottom:12px;font-weight:700}
+  .gw a:last-child:nth-child(odd){grid-column:1/-1}
   @media(max-width:820px){.gw{grid-template-columns:1fr}}
   .free-ask{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:26px;padding:24px 28px;border-radius:16px;border:1px solid rgba(255,79,216,.35);background:linear-gradient(120deg,rgba(58,20,58,.45),rgba(18,10,46,.88))}
   .free-ask p{font-size:14.5px;color:#E6DBF3;max-width:640px}
@@ -331,12 +334,12 @@
   <div class="wrap">
     <p class="eyebrow">Services · free to start</p>
     <h1>Free where it <span class="glow-text">heals</span>. Paid where it <span class="glow-text">teaches</span>.</h1>
-    <p class="lead">Seven free worlds for the hard nights, kept free by the people they helped. Two paid courses for the skills that change your income. One service for people who have a course in them.</p>
+    <p class="lead">Ten free worlds for healing and growth, kept free by the people they helped. Three paid courses for the skills that change your income. One service for people who have a course in them.</p>
     <div class="actions" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:32px">
       <a class="btn btn-primary" href="index.html#worlds">Start with the free worlds</a>
       <a class="btn btn-magic" href="#pricing">See what is paid</a>
     </div>
-    <p class="micro"><b>●</b> 7 free worlds &nbsp;·&nbsp; <b>●</b> 2 courses, 21 modules &nbsp;·&nbsp; <b>●</b> healing is never sold here</p>
+    <p class="micro"><b>●</b> 10 free worlds &nbsp;·&nbsp; <b>●</b> 3 paid courses &nbsp;·&nbsp; <b>●</b> healing is never sold here</p>
   </div>
 </section>
 
@@ -352,7 +355,7 @@
       <div class="rule-card free">
         <p class="eyebrow" style="color:var(--cyan)">Free, always</p>
         <h3>Healing costs nothing</h3>
-        <p>Grief. Crisis. Anger. Abuse. Addiction. The nervous system. Seven full programs, no charge, no card, no membership fee. Not a trial, not a teaser for an upsell.</p>
+        <p>Grief. Crisis. Anger. Abuse. Addiction. The nervous system. Purpose. Parenting. Ten full programs, no charge, no card, no membership fee. Not a trial, not a teaser for an upsell.</p>
       </div>
       <div class="rule-card give">
         <p class="eyebrow" style="color:var(--magenta)">How it stays free</p>
@@ -362,7 +365,7 @@
       <div class="rule-card paid">
         <p class="eyebrow">Paid, because it pays you back</p>
         <h3>Skills are $69 and $97</h3>
-        <p>Money, credit, taxes, AI, automation. Two courses, one payment each, lifetime access. Nothing about healing is ever sold here.</p>
+        <p>Money, credit, taxes, real estate, AI, automation. Three courses, one payment each, lifetime access. Nothing about healing is ever sold here.</p>
       </div>
     </div>
   </div>
@@ -373,8 +376,8 @@
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Free admission · always</p>
-      <h2>The seven free <span class="glow-text">worlds</span></h2>
-      <p>Each one is a short guided program you can finish in a night or work through slowly. All seven are open now, on the main site, with no payment step anywhere in them.</p>
+      <h2>The ten free <span class="glow-text">worlds</span></h2>
+      <p>Each one is a short guided program you can finish in a night or work through slowly. All ten are open now, on the main site, with no payment step anywhere in them.</p>
     </div>
     <div class="gw">
       <a href="https://www.raisingawarenesstogether.com/challenge-page/3-day-nervous-system-reset" target="_top">
@@ -412,6 +415,21 @@
         <h3>Addiction and Recovery</h3>
         <p>Honest ground for the first real day.</p>
       </a>
+      <a href="https://www.raisingawarenesstogether.com/challenge-page/find-your-purpose" target="_top">
+        <span class="tagfree">Free</span>
+        <h3>Find Your Purpose</h3>
+        <p>More meaning and direction, built on what research shows.</p>
+      </a>
+      <a href="https://www.raisingawarenesstogether.com/challenge-page/healthy-coping-for-lifes-challenges" target="_top">
+        <span class="tagfree">Free</span>
+        <h3>Healthy Coping for Life&#8217;s Challenges</h3>
+        <p>For parents: simple, everyday tools for building resilience in children.</p>
+      </a>
+      <a href="https://www.raisingawarenesstogether.com/challenge-page/flow-guardian-guide" target="_top">
+        <span class="tagfree">Free</span>
+        <h3>The Flow Guardian Guide</h3>
+        <p>For parents: recognizing and protecting your child&#8217;s natural flow states.</p>
+      </a>
       <a href="#give">
         <span class="tagfree">Keeps them free</span>
         <h3>Pay it forward</h3>
@@ -420,7 +438,7 @@
     </div>
 
     <div class="free-ask">
-      <p><b>All seven are free, and they stay free.</b> Nothing here asks you for a card. If one of them helped you and you can spare something, this is what keeps the door open for the next person who cannot pay.</p>
+      <p><b>All ten are free, and they stay free.</b> Nothing here asks you for a card. If one of them helped you and you can spare something, this is what keeps the door open for the next person who cannot pay.</p>
       <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/product-page/donation-support-raising-awareness-together" target="_top">Make a donation</a>
     </div>
   </div>
@@ -431,7 +449,7 @@
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">The paid side</p>
-      <h2>Two courses, both about <span class="glow-text">building</span></h2>
+      <h2>Three courses, all about <span class="glow-text">building</span></h2>
       <p>Skills only. These are the things that raise your income, so they carry a price. One payment, lifetime access, all sales final, no subscription, no upsell ladder behind them.</p>
     </div>
     <div class="tiers">
@@ -460,6 +478,18 @@
           <li>14 modules, self-paced, lifetime access</li>
         </ul>
         <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/money-power-freedom-financial-literacy" target="_top">Open the vault · $69</a>
+      </div>
+      <div class="tier">
+        <p class="eyebrow" style="color:var(--gold)">Own</p>
+        <h3>Rental Property Freedom: Build Wealth with DSCR Loans</h3>
+        <p style="color:#C6BCE4;font-size:14.5px">A step-by-step course on buying rental property with DSCR loans, the investor loans that qualify you mainly on a property&#8217;s rent instead of your paycheck. 7 sections, 19 lessons.</p>
+        <div class="price">$97</div>
+        <ul>
+          <li>The exact formula lenders use</li>
+          <li>How to start with a small down payment by house hacking</li>
+          <li>How to stay legal as a landlord</li>
+        </ul>
+        <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/rental-property-freedom-dscr" target="_top">Start building · $97</a>
       </div>
     </div>
 
@@ -537,7 +567,7 @@
     <div class="faq">
       <details>
         <summary>Are the healing programs really free?</summary>
-        <p>Yes. All seven are free to work through, with no payment step and no upsell inside them. The site may ask you to create a free account so it can save your place. That is the only ask.</p>
+        <p>Yes. All ten free programs are free to work through, with no payment step and no upsell inside them. The site may ask you to create a free account so it can save your place. That is the only ask.</p>
       </details>
       <details>
         <summary>Why are the money and AI courses paid?</summary>
