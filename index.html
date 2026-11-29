@@ -1525,12 +1525,18 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
     (function(n){ d.addEventListener('click',function(){ go(n); }); })(i);
     dots.appendChild(d);
   }
+  var pinned=null;
+  function cardStep(){ var c=cards[0]; return c ? c.getBoundingClientRect().width + 20 : 300; }
   function go(n){
     n=Math.max(0,Math.min(cards.length-1,n));
+    pinned=n;
     var tr=track.getBoundingClientRect(), r=cards[n].getBoundingClientRect();
     var left=track.scrollLeft + (r.left - tr.left) - (track.clientWidth - r.width)/2;
     track.scrollTo({left:Math.max(0,left),behavior:'smooth'});
+    sync();
   }
+  function nudge(dir){ pinned=null; track.scrollBy({left:dir*cardStep(),behavior:'smooth'}); }
+  ['pointerdown','wheel','touchstart'].forEach(function(ev){ track.addEventListener(ev,function(){ pinned=null; },{passive:true}); });
   function current(){
     var max=track.scrollWidth - track.clientWidth;
     if(track.scrollLeft < 4) return 0;
@@ -1543,17 +1549,17 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
     return best;
   }
   function sync(){
-    var n=current();
+    var n=(pinned!==null)?pinned:current();
     var ds=dots.children;
     for(var i=0;i<ds.length;i++) ds[i].className='orbit-dot'+(i===n?' on':'');
   }
   btns.forEach(function(b){
-    b.addEventListener('click',function(){ go(current() + (b.getAttribute('data-orbit')==='next'?1:-1)); });
+    b.addEventListener('click',function(){ nudge(b.getAttribute('data-orbit')==='next'?1:-1); });
   });
   var t; track.addEventListener('scroll',function(){ clearTimeout(t); t=setTimeout(sync,90); });
   track.addEventListener('keydown',function(e){
-    if(e.key==='ArrowRight'){ e.preventDefault(); go(current()+1); }
-    if(e.key==='ArrowLeft'){ e.preventDefault(); go(current()-1); }
+    if(e.key==='ArrowRight'){ e.preventDefault(); nudge(1); }
+    if(e.key==='ArrowLeft'){ e.preventDefault(); nudge(-1); }
   });
   sync();
 })();
@@ -1783,9 +1789,9 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
     setInterval(function(){
       if(!inView||hovering||down||userTook) return;
       if(Date.now()-idle<7000) return;
-      var n=nearest()+1;
-      if(n>cards.length-1) n=0;
-      track.scrollTo({left:centerLeft(n),behavior:'smooth'});
+      var max=track.scrollWidth-track.clientWidth;
+      if(track.scrollLeft>=max-4){ track.scrollTo({left:0,behavior:'smooth'}); }
+      else { var c=cards[0]; track.scrollBy({left:(c?c.getBoundingClientRect().width+20:300),behavior:'smooth'}); }
       idle=Date.now();
     },6800);
   }
