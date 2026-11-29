@@ -120,7 +120,7 @@
   @media(max-width:660px){.w3,.w4,.w6{grid-column:span 12}}
 
   /* COURSES: prize tiers */
-  .tiers{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .tier{position:relative;border-radius:22px;padding:44px 38px;background:linear-gradient(170deg,rgba(26,16,64,.96),rgba(9,4,24,.98));border:1px solid rgba(139,92,255,.45);overflow:hidden;transition:.3s}
   .tier:hover{transform:translateY(-4px);box-shadow:0 30px 70px rgba(139,92,255,.3)}
   .tier.vip{border-color:rgba(255,203,107,.6);background:linear-gradient(170deg,rgba(58,30,10,.55),rgba(26,16,64,.97) 45%,rgba(9,4,24,.98))}
@@ -131,7 +131,9 @@
   .tier ul{list-style:none;margin:22px 0 28px;display:grid;gap:11px;font-size:14px;color:#5C5750}
   .tier li:before{content:"✦";color:var(--gold);margin-right:11px}
   .tier .btn{width:100%;justify-content:center}
-  @media(max-width:860px){.tiers{grid-template-columns:1fr}}
+  @media(max-width:1100px){.tiers{grid-template-columns:1fr 1fr}.tiers>.tier:nth-child(3):last-child{grid-column:1/-1}}
+  @media(max-width:860px){.tiers{grid-template-columns:1fr}.tiers>.tier:nth-child(3):last-child{grid-column:auto}}
+  @media(min-width:1101px){.tier{padding:40px 30px}}
 
   /* STORY band with islands art */
   .band{position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(139,92,255,.4);padding:70px 56px}
@@ -850,8 +852,8 @@
 
 <div class="ticker">
   <div class="ticker-track">
-    <div>3-Day Nervous System Reset <span>✦</span> Crisis &amp; Suicide Prevention <span>✦</span> Grief &amp; Loss <span>✦</span> Anger That Actually Works <span>✦</span> Safe and Seen <span>✦</span> Protect Your Peace <span>✦</span> Addiction &amp; Recovery <span>✦</span></div>
-    <div>3-Day Nervous System Reset <span>✦</span> Crisis &amp; Suicide Prevention <span>✦</span> Grief &amp; Loss <span>✦</span> Anger That Actually Works <span>✦</span> Safe and Seen <span>✦</span> Protect Your Peace <span>✦</span> Addiction &amp; Recovery <span>✦</span></div>
+    <div>3-Day Nervous System Reset <span>✦</span> Crisis &amp; Suicide Prevention <span>✦</span> Grief &amp; Loss <span>✦</span> Anger That Actually Works <span>✦</span> Safe and Seen <span>✦</span> Protect Your Peace <span>✦</span> Addiction &amp; Recovery <span>✦</span> Find Your Purpose <span>✦</span> Healthy Coping <span>✦</span> Flow Guardian <span>✦</span></div>
+    <div>3-Day Nervous System Reset <span>✦</span> Crisis &amp; Suicide Prevention <span>✦</span> Grief &amp; Loss <span>✦</span> Anger That Actually Works <span>✦</span> Safe and Seen <span>✦</span> Protect Your Peace <span>✦</span> Addiction &amp; Recovery <span>✦</span> Find Your Purpose <span>✦</span> Healthy Coping <span>✦</span> Flow Guardian <span>✦</span></div>
   </div>
 </div>
 
@@ -1044,6 +1046,15 @@
       <a style="--planet:url(images/cosmos-portrait.jpg)" class="world planet w4" href="https://www.raisingawarenesstogether.com/challenge-page/addiction-and-recovery" target="_top">
         <div><div class="badge free">Free entry</div><h3>Addiction &amp; Recovery</h3><p>Honest ground for the first real day.</p></div>
       </a>
+      <a style="--planet:url(images/cosmos-pathfinder.jpg)" class="world planet w4" href="https://www.raisingawarenesstogether.com/challenge-page/find-your-purpose" target="_top">
+        <div><div class="badge new">New path</div><h3>Find Your Purpose</h3><p>More meaning and direction, built on what research shows.</p></div>
+      </a>
+      <a style="--planet:url('https://static.wixstatic.com/media/bcf158_866ca57b9a1649fdb81f79268b3b0a53~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-healthy-coping.jpg')" class="world planet w4" href="https://www.raisingawarenesstogether.com/challenge-page/healthy-coping-for-lifes-challenges" target="_top">
+        <div><div class="badge free">Free entry</div><h3>Healthy Coping for Life&#8217;s Challenges</h3><p>For parents: simple, everyday tools for building resilience in children.</p></div>
+      </a>
+      <a style="--planet:url('https://static.wixstatic.com/media/bcf158_0eec68f52e694856a6f12caad83d342b~mv2.png/v1/crop/x_300,y_120,w_724,h_724/fill/w_700,h_700,al_c,q_85,enc_auto/card-flow-guardian.jpg')" class="world planet w4" href="https://www.raisingawarenesstogether.com/challenge-page/flow-guardian-guide" target="_top">
+        <div><div class="badge free">Free entry</div><h3>The Flow Guardian Guide</h3><p>For parents: recognizing and protecting your child&#8217;s natural flow states.</p></div>
+      </a>
       <a style="--planet:url(images/cosmos-gathering.jpg)" class="world planet w4" href="https://www.raisingawarenesstogether.com/challenges" target="_top">
         <div><div class="badge new">Start here</div><h3>Learning How To Build</h3><p>For the night you decide to build something of your own. The door to the full program list, not a course.</p></div>
       </a>
@@ -1081,7 +1092,7 @@
     </div>
 
     <div class="tiers">
-      <div class="tier vip planet" style="--planet:url(images/cosmos-ringed.jpg)">
+      <div class="tier vip planet" style="--planet:url('https://static.wixstatic.com/media/bcf158_ced457c931f24784abc43322b50069a3~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-ai-driven-business.jpg')">
         <div class="tag">Best value</div>
         <p class="eyebrow" style="color:var(--cyan)">Build</p>
         <h3>The AI-Driven Business: 2026 Automation Mastery</h3>
@@ -1096,7 +1107,7 @@
         <a class="cv-more" href="https://www.raisingawarenesstogether.com/challenge-page/ai-automations-2026-business-mastery" target="_top">See what is inside &rarr;</a>
       </div>
 
-      <div class="tier planet" style="--planet:url(images/cosmos-spiral.jpg)">
+      <div class="tier planet" style="--planet:url('https://static.wixstatic.com/media/bcf158_972e387f92f64034ba50731d1dd27b54~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-money-power-freedom.jpg')">
         <p class="eyebrow">Foundation</p>
         <h3>Money, Power &amp; Freedom</h3>
         <p style="color:#5C5750;font-size:14.5px">Money has rules. Freedom is the reward for learning them. 14 modules built for people who were never taught this.</p>
@@ -1108,6 +1119,20 @@
         </ul>
         <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/money-power-freedom-financial-literacy" target="_top">Open the vault</a>
         <a class="cv-more" href="https://www.raisingawarenesstogether.com/challenge-page/money-power-freedom-financial-literacy" target="_top">See what is inside &rarr;</a>
+      </div>
+
+      <div class="tier planet" style="--planet:url('https://static.wixstatic.com/media/bcf158_8df18a6bed8e44f7bfad098dfdc6b792~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-rental-property-freedom.jpg')">
+        <p class="eyebrow" style="color:var(--gold)">Own</p>
+        <h3>Rental Property Freedom: Build Wealth with DSCR Loans</h3>
+        <p style="color:#5C5750;font-size:14.5px">A step-by-step course on buying rental property with DSCR loans, the investor loans that qualify you mainly on a property&#8217;s rent instead of your paycheck. 7 sections, 19 lessons.</p>
+        <div class="price">$97</div>
+        <ul>
+          <li>The exact formula lenders use</li>
+          <li>How to start with a small down payment by house hacking</li>
+          <li>How to stay legal as a landlord</li>
+        </ul>
+        <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/rental-property-freedom-dscr" target="_top">Start building</a>
+        <a class="cv-more" href="https://www.raisingawarenesstogether.com/challenge-page/rental-property-freedom-dscr" target="_top">See what is inside &rarr;</a>
       </div>
     </div>
   </div>
@@ -1271,7 +1296,7 @@ var COURSES = {
   "nervous-system-reset": {
     free: true,
     title: "3-Day Nervous System Reset", tagline: "Three nights, three short practices. For when your body refuses to settle.",
-    art: "images/cosmos-hands.jpg", chip: "Free entry", alt: "3 steps · self-paced", chip2: "Most entered",
+    art: "images/cosmos-spiral.jpg", chip: "Free entry", alt: "3 steps · self-paced", chip2: "Most entered",
     about: "Feel calmer in five minutes a day. A free three-day mini-course teaching three science-backed ways to steer your own stress response: interrupt a stress spike fast, release held tension from the body, and downshift into deep rest at bedtime. Each day is one short practice you can feel working. No hype, no miracle claims, just well-researched tools from respiratory physiology and somatic practice, explained plainly.",
     bullets: ["Day 1: interrupt a stress spike in about five minutes","Day 2: release tension the body has been holding","Day 3: downshift into deep rest at bedtime","Built on respiratory physiology and somatic practice, no hype"],
     cta: "Enter this world", url: BASE + "/challenge-page/3-day-nervous-system-reset?programId=012b4bd5-1a39-4538-add4-e1ad53256161"
@@ -1279,7 +1304,7 @@ var COURSES = {
   "crisis-and-suicide-prevention": {
     free: true,
     title: "Crisis & Suicide Prevention: You Matter", tagline: "What to say, what to do, and how to stay when someone is in the dark.",
-    art: "images/cosmos-enlightened.jpg", chip: "Free entry", alt: "7 steps · self-paced",
+    art: "images/cosmos-ringed.jpg", chip: "Free entry", alt: "7 steps · self-paced",
     about: "A free, self-paced course for anyone who wants to understand mental health crisis, recognize the warning signs, and know what to do, for themselves or for someone they care about. Written with honesty and care.",
     bullets: ["What a mental health crisis actually is","The warning signs, and how to catch them early","What to say, and what never to say","How to stay with someone in the dark","Where to bring in professional help"],
     help: "If you are in crisis right now: call or text 988. Free, confidential, 24/7.",
@@ -1288,7 +1313,7 @@ var COURSES = {
   "through-the-dark": {
     free: true,
     title: "Through the Dark: Grief and Loss", tagline: "Grief and loss, walked through instead of around.",
-    art: "images/cosmos-gathering.jpg", chip: "Free entry", alt: "7 steps · self-paced",
+    art: "images/cosmos-enlightened.jpg", chip: "Free entry", alt: "7 steps · self-paced",
     about: "A free, self-paced course for anyone carrying grief: after death, relationship loss, identity loss, or the many other forms loss takes.",
     bullets: ["What grief really is, and is not","How to stay present with pain instead of routing around it","Finding meaning when the old meaning is gone","Rebuilding connection","Moving forward without forgetting"],
     cta: "Enter this world", url: BASE + "/challenge-page/through-the-dark-grief-and-loss?programId=e7b5ac6c-3332-4dc0-aee8-e56a9f52a09e"
@@ -1304,7 +1329,7 @@ var COURSES = {
   "protect-your-peace": {
     free: true,
     title: "Protect Your Peace", tagline: "Narcissistic patterns, and how to detach without a war.",
-    art: "images/cosmos-portrait.jpg", chip: "Free entry", alt: "27 steps · self-paced", chip2: "New path",
+    art: "images/cosmos-hands.jpg", chip: "Free entry", alt: "21 steps · self-paced", chip2: "New path",
     about: "Learn to spot common narcissistic and manipulative patterns, understand different behavior profiles, and take practical steps to set boundaries, reduce contact, and safely detach.",
     bullets: ["Spot the common narcissistic and manipulative patterns","Understand the different behavior profiles","Set boundaries and reduce contact safely","De-escalation and documentation tactics","Build a personal protection plan","A starting self-check quiz for red flags and risk level"],
     cta: "Enter this world", url: BASE + "/challenge-page/protect-your-peace?programId=e5779087-cc60-455e-ac68-4c12d0097839"
@@ -1321,22 +1346,47 @@ var COURSES = {
   "addiction-and-recovery": {
     free: true,
     title: "Addiction & Recovery", tagline: "Honest ground for the first real day.",
-    art: "images/cosmos-ringed.jpg", chip: "Free entry", alt: "9 steps · self-paced",
+    art: "images/cosmos-portrait.jpg", chip: "Free entry", alt: "9 steps · self-paced",
     about: "A free, self-paced course for anyone affected by addiction, whether it is yours or someone you love. No judgment. Just real information and real tools.",
     bullets: ["The science of addiction","Breaking the cycle","Building support that lasts","Managing triggers","Rebuilding your life","Long-term recovery"],
     cta: "Enter this world", url: BASE + "/challenge-page/addiction-and-recovery?programId=f07a19b8-2421-4266-9d8f-669e7e977728"
   },
+  "find-your-purpose": {
+    free: true,
+    title: "Find Your Purpose", tagline: "More meaning and direction, built on what research shows.",
+    art: "images/cosmos-pathfinder.jpg", chip: "Free entry", alt: "18 steps · self-paced", chip2: "New path",
+    about: "A free, self-paced course for anyone who wants more meaning and direction in life. Six modules walk you through what research shows about purpose, clarifying your values, discovering your strengths, testing directions in real life, turning purpose into action, and staying the course. Each module includes a narrated slide lesson, a reflection check-in, and a short quiz. Every fact is drawn from published research, with sources listed in each lesson.",
+    bullets: ["What research shows purpose really is","Clarifying the values you want to live toward","Discovering your strengths","Testing directions in real life with small steps","Turning purpose into action","Staying the course after a setback"],
+    help: "This course is educational and is not a substitute for professional mental health care. In the U.S., you can call or text 988 any time.",
+    cta: "Enter this world", url: BASE + "/challenge-page/find-your-purpose?programId=f1454ff9-b480-4936-bb53-3ae3e93d88b0"
+  },
+  "healthy-coping": {
+    free: true,
+    title: "Healthy Coping for Life's Challenges: Building Resilience in Children", tagline: "For parents: simple, everyday tools for building resilience in children.",
+    art: "https://static.wixstatic.com/media/bcf158_866ca57b9a1649fdb81f79268b3b0a53~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-healthy-coping.jpg", chip: "Free entry", alt: "6 steps · self-paced",
+    about: "A free, self-paced course for parents on building resilience in children. Resilience is built through supportive relationships and practice, and this course gives you simple, everyday tools for it, with sources listed for every research claim. Six short lessons, each with a quick check. An everyday toolkit for ordinary stress and setbacks, not a replacement for professional care.",
+    bullets: ["The signs a child may be struggling","Four foundational coping tools: name the feeling, calm the body, express it creatively, stay connected","Building coping into daily life","What to do in the moment when a child is overwhelmed","When to seek extra support"],
+    cta: "Enter this world", url: BASE + "/challenge-page/healthy-coping-for-lifes-challenges?programId=045890a9-3aba-47ba-b7b9-12afd6c6d55a"
+  },
+  "flow-guardian": {
+    free: true,
+    title: "The Flow Guardian Guide: Protecting Your Child's Natural Flow States", tagline: "For parents: recognizing and protecting your child's natural flow states.",
+    art: "https://static.wixstatic.com/media/bcf158_0eec68f52e694856a6f12caad83d342b~mv2.png/v1/crop/x_300,y_120,w_724,h_724/fill/w_700,h_700,al_c,q_85,enc_auto/card-flow-guardian.jpg", chip: "Free entry", alt: "6 steps · self-paced",
+    about: "A free, self-paced course for parents on recognizing and protecting your child's natural flow states, the moments of deep absorption where curiosity and skill can grow. Grounded in psychologist Mihály Csíkszentmihályi's research on flow. Six short lessons, each with a quick check. Free to keep and share.",
+    bullets: ["Four signals worth noticing: deep absorption, coming back for more, persistent questions, sticking with hard things","What research says about praise, toys and free play","How to build a flow-friendly home","Common flow killers and simple fixes","A simple weekly check-in"],
+    cta: "Enter this world", url: BASE + "/challenge-page/flow-guardian-guide?programId=dfe00581-4161-4bb5-9689-b5b4f4049da6"
+  },
   "learning-how-to-build": {
     free: true,
     title: "Learning How To Build", tagline: "For the night you decide to build something of your own.",
-    art: "images/cosmos-enlightened.jpg", chip: "Free entry", alt: "Start here",
+    art: "images/cosmos-gathering.jpg", chip: "Free entry", alt: "Start here",
     about: "The starting line. Work through the free programs first so your body and your head are steady, then move into the builds in the vault when you are ready to make something of your own.",
     bullets: ["Start with the free worlds and the program list","Pick one build, not five","Small actions, repeated, beat big plans abandoned","The vault is where the deeper builds live"],
     cta: "See all programs", url: BASE + "/challenges"
   },
   "ai-driven-business": {
     title: "The AI-Driven Business: 2026 Automation Mastery", tagline: "An automated, AI-powered business that keeps running when you stop.",
-    art: "images/cosmos-ringed.jpg", chip: "$97 · lifetime", alt: "7 modules · self-paced", chip2: "Best value",
+    art: "https://static.wixstatic.com/media/bcf158_ced457c931f24784abc43322b50069a3~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-ai-driven-business.jpg", chip: "$97 · lifetime", alt: "7 modules · self-paced", chip2: "Best value",
     about: "Stop trading time for money. A step-by-step program for building an automated, AI-powered business with the tools reshaping 2026: ChatGPT, Claude, Wix and Zapier. Set the foundation, then let the machine carry the routine work.",
     bullets: ["Seven modules, self-paced, with lifetime access","Lead capture and follow-up on autopilot","24/7 virtual support agents","Content and SEO running without you"],
     cta: "Claim the course · $97", url: BASE + "/challenge-page/ai-automations-2026-business-mastery",
@@ -1344,10 +1394,18 @@ var COURSES = {
   },
   "money-power-freedom": {
     title: "Money, Power & Freedom", tagline: "Money has rules. Freedom is the reward for learning them.",
-    art: "images/cosmos-temple.jpg", chip: "$69 · lifetime", alt: "14 modules · self-paced",
+    art: "https://static.wixstatic.com/media/bcf158_972e387f92f64034ba50731d1dd27b54~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-money-power-freedom.jpg", chip: "$69 · lifetime", alt: "14 modules · self-paced",
     about: "Money has rules. Freedom is the reward for learning them. Fourteen modules built for people who were never taught this, from the first credit score to the legacy you leave.",
     bullets: ["Credit, debt, investing, real estate, taxes","Starting a business with little to nothing","From the mindset to the legacy","14 modules, self-paced, lifetime access"],
     cta: "Open the vault · $69", url: BASE + "/challenge-page/money-power-freedom-financial-literacy",
+    note: "One payment, lifetime access. All sales final."
+  },
+  "rental-property-freedom": {
+    title: "Rental Property Freedom: Build Wealth with DSCR Loans", tagline: "Buying rental property with DSCR loans, the investor loans that qualify you mainly on a property's rent.",
+    art: "https://static.wixstatic.com/media/bcf158_8df18a6bed8e44f7bfad098dfdc6b792~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/card-rental-property-freedom.jpg", chip: "$97 · lifetime", alt: "19 lessons · self-paced",
+    about: "A step-by-step course on buying rental property with DSCR loans, the investor loans that qualify you mainly on a property's rent instead of your paycheck. 7 sections, 19 lessons.",
+    bullets: ["The exact formula lenders use","How to start with a small down payment by house hacking","How to stay legal as a landlord"],
+    cta: "Start building · $97", url: BASE + "/challenge-page/rental-property-freedom-dscr",
     note: "One payment, lifetime access. All sales final."
   }
 };
