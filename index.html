@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raising Awareness Together — Founded from the heart, built for humanity</title>
+<meta name="description" content="Ten free self-paced healing courses: nervous system reset, grief, anger, recovery and more. Plus skill courses in AI business, money and real estate from $69, with lifetime access.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.raisingawarenesstogether.com/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Raising Awareness Together", "url": "https://www.raisingawarenesstogether.com/", "logo": "https://www.raisingawarenesstogether.com/images/icon.jpg"}, {"@type": "Course", "name": "The AI-Driven Business: 2026 Automation Mastery", "description": "Build an automated, AI-powered business using ChatGPT, Claude, Wix and Zapier. Self-paced, lifetime access.", "provider": {"@type": "Organization", "name": "Raising Awareness Together"}, "offers": {"@type": "Offer", "price": "97", "priceCurrency": "USD", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://www.raisingawarenesstogether.com/challenge-page/ai-automations-2026-business-mastery"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}, {"@type": "Course", "name": "Money, Power & Freedom", "description": "Financial literacy for real life: credit, debt, investing, real estate and taxes. 14 modules, lifetime access.", "provider": {"@type": "Organization", "name": "Raising Awareness Together"}, "offers": {"@type": "Offer", "price": "69", "priceCurrency": "USD", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://www.raisingawarenesstogether.com/challenge-page/money-power-freedom-financial-literacy"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}, {"@type": "Course", "name": "Rental Property Freedom: Build Wealth with DSCR Loans", "description": "A step-by-step course on buying rental property with DSCR loans. 7 sections, 19 lessons, lifetime access.", "provider": {"@type": "Organization", "name": "Raising Awareness Together"}, "offers": {"@type": "Offer", "price": "97", "priceCurrency": "USD", "category": "Paid", "availability": "https://schema.org/InStock", "url": "https://www.raisingawarenesstogether.com/challenge-page/rental-property-freedom-dscr"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "Self-paced"}}]}</script>
 <meta property="og:image" content="https://www.raisingawarenesstogether.com/images/cosmos-enlightened.jpg">
 <meta property="og:title" content="Raising Awareness Together">
 <meta property="og:description" content="Founded from the heart, built for humanity. Free worlds for the hard nights, courses for the climb after.">
@@ -781,13 +786,37 @@
     .brand{font-size:13px;min-width:0}
     .card-glow{padding:26px 20px}
   }
+
+  /* ===== SMOOTH UX LAYER (phone spacing, readable on every screen) ===== */
+  .crisisbar .cb-extra{white-space:nowrap}
+  @media(max-width:760px){
+    body{padding-bottom:0!important}
+    .primelaw{position:static!important;background:rgba(5,2,15,.92)!important;padding:18px 18px 22px!important;margin-top:0}
+    .crisisbar{padding:7px 12px!important;font-size:11.5px!important}
+    .crisisbar .cb-extra{display:none}
+  }
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #FFCB6B;outline-offset:3px}
+
+  /* hero micro line: dark glass, not the old light-theme white */
+  .hero .micro{background:rgba(18,10,46,.55)!important;border:1px solid rgba(139,92,255,.3);backdrop-filter:blur(10px)}
+  .ms-tagline{padding:14px 20px 0!important}
+  /* proof strip under the hero buttons: real facts only */
+  .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:22px auto 0;max-width:640px;font-size:12.5px;color:#CFC5EA}
+  .facts span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+  .facts span:before{content:"✦";color:#FFCB6B;font-size:11px}
+  .tier .paynote{margin:8px 0 0;font-size:12px;color:#A99FCE;letter-spacing:.02em}
+  /* sticky phone bar: the next step is always one tap away */
+  .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:70;display:none;gap:8px;padding:8px;border-radius:999px;
+    background:rgba(12,6,32,.94);border:1px solid rgba(139,92,255,.45);box-shadow:0 18px 50px rgba(5,2,15,.7);backdrop-filter:blur(14px);
+    transform:translateY(140%);transition:transform .3s ease}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+  .mbar .go{background:linear-gradient(100deg,#FFCB6B,#FF9E3D);color:#1B0F00}
+  .mbar .alt{color:#EDE6FF;border:1px solid rgba(139,92,255,.6)}
+  @media(max-width:760px){.mbar{display:flex}.orbit-progress{display:none!important}footer{padding-bottom:84px}}
 </style>
 </head>
 <body>
-<div class="primelaw" aria-hidden="true">
-  <p>&ldquo;No person, group of persons, or government shall initiate force, threat of force, or fraud against any individual&rsquo;s self, property, or contract.&rdquo;</p>
-  <span>The Prime Law &middot; Mark Hamilton</span>
-</div>
 
 
 <div class="stars"></div>
@@ -818,7 +847,7 @@
     <a href="#give">Give</a>
     <a class="btn btn-primary" href="#worlds">Enter free</a>
   </div>
-  <div class="crisisbar">In crisis right now? <a href="tel:988">Call or text 988</a> &nbsp;·&nbsp; free, confidential, 24/7 &nbsp;·&nbsp; <a href="https://findahelpline.com" target="_blank" rel="noopener">outside the US</a></div>
+  <div class="crisisbar">In crisis right now? <a href="tel:988">Call or text 988</a> &nbsp;·&nbsp; <span class="cb-extra">free, confidential, 24/7 &nbsp;·&nbsp;</span> <a href="https://findahelpline.com" target="_blank" rel="noopener">outside the US</a></div>
 </header>
 
 <main>
@@ -836,6 +865,7 @@
         <a class="btn btn-magic" href="#build">💡 Share your idea</a>
       </div>
       <p class="micro">Free to walk in · 10 worlds open tonight · healing is never sold here</p>
+      <p class="facts"><span>10 free courses</span><span>Skill courses from $69</span><span>Lifetime access</span><span>Card, PayPal or Klarna</span></p>
     </div>
   </div>
 </section>
@@ -1099,6 +1129,7 @@
         <h3>The AI-Driven Business: 2026 Automation Mastery</h3>
         <p style="color:#5C5750;font-size:14.5px">An automated, AI-powered business using ChatGPT, Claude, Wix and Zapier. Seven modules, self-paced, lifetime access.</p>
         <div class="price">$97</div>
+        <p class="paynote">One payment · lifetime access · card, PayPal or Klarna</p>
         <ul>
           <li>Lead capture and follow-up on autopilot</li>
           <li>24/7 virtual support agents</li>
@@ -1113,6 +1144,7 @@
         <h3>Money, Power &amp; Freedom</h3>
         <p style="color:#5C5750;font-size:14.5px">Money has rules. Freedom is the reward for learning them. 14 modules built for people who were never taught this.</p>
         <div class="price">$69</div>
+        <p class="paynote">One payment · lifetime access · card, PayPal or Klarna</p>
         <ul>
           <li>Credit, debt, investing, real estate, taxes</li>
           <li>Starting a business with little to nothing</li>
@@ -1127,6 +1159,7 @@
         <h3>Rental Property Freedom: Build Wealth with DSCR Loans</h3>
         <p style="color:#5C5750;font-size:14.5px">A step-by-step course on buying rental property with DSCR loans, the investor loans that qualify you mainly on a property&#8217;s rent instead of your paycheck. 7 sections, 19 lessons.</p>
         <div class="price">$97</div>
+        <p class="paynote">One payment · lifetime access · card, PayPal or Klarna</p>
         <ul>
           <li>The exact formula lenders use</li>
           <li>How to start with a small down payment by house hacking</li>
@@ -1818,6 +1851,25 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
     void stage.offsetWidth;
     parts.forEach(function(el){ el.style.animation=''; });
   });
+})();
+</script>
+<div class="primelaw" aria-hidden="true">
+  <p>&ldquo;No person, group of persons, or government shall initiate force, threat of force, or fraud against any individual&rsquo;s self, property, or contract.&rdquo;</p>
+  <span>The Prime Law &middot; Mark Hamilton</span>
+</div>
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a class="go" href="#worlds">Start free</a>
+  <a class="alt" href="#courses">Courses from $69</a>
+</nav>
+<script>
+(function(){
+  var bar=document.getElementById('mbar'); if(!bar||!('IntersectionObserver' in window)) return;
+  var hero=document.getElementById('top'), hide=[document.getElementById('courses'),document.querySelector('footer'),document.getElementById('welcome')].filter(Boolean);
+  var pastHero=false, blocked=new Set();
+  function sync(){ bar.classList.toggle('show', pastHero && blocked.size===0); }
+  new IntersectionObserver(function(e){ pastHero=!e[0].isIntersecting; sync(); }).observe(hero);
+  var io=new IntersectionObserver(function(es){ es.forEach(function(x){ x.isIntersecting?blocked.add(x.target):blocked.delete(x.target); }); sync(); },{rootMargin:'0px 0px -30% 0px'});
+  hide.forEach(function(h){ io.observe(h); });
 })();
 </script>
 </body>

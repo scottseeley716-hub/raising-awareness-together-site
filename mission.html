@@ -191,13 +191,19 @@
     .primelaw p{font-size:10px;line-height:1.45}
     .primelaw span{font-size:7px;letter-spacing:.24em}
   }
+
+  /* ===== SMOOTH UX LAYER (phone spacing, readable on every screen) ===== */
+  .crisisbar .cb-extra{white-space:nowrap}
+  @media(max-width:760px){
+    body{padding-bottom:0!important}
+    .primelaw{position:static!important;background:rgba(5,2,15,.92)!important;padding:18px 18px 22px!important;margin-top:0}
+    .crisisbar{padding:7px 12px!important;font-size:11.5px!important}
+    .crisisbar .cb-extra{display:none}
+  }
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #FFCB6B;outline-offset:3px}
 </style>
 </head>
 <body>
-<div class="primelaw" aria-hidden="true">
-  <p>&ldquo;No person, group of persons, or government shall initiate force, threat of force, or fraud against any individual&rsquo;s self, property, or contract.&rdquo;</p>
-  <span>The Prime Law &middot; Mark Hamilton</span>
-</div>
 
 
 <div class="stars"></div>
@@ -419,5 +425,9 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
+<div class="primelaw" aria-hidden="true">
+  <p>&ldquo;No person, group of persons, or government shall initiate force, threat of force, or fraud against any individual&rsquo;s self, property, or contract.&rdquo;</p>
+  <span>The Prime Law &middot; Mark Hamilton</span>
+</div>
 </body>
 </html>

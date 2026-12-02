@@ -43,6 +43,16 @@
     line-height:1.5;letter-spacing:.05em;color:#E4DCFA}
   .primelaw span{font-family:ui-monospace,monospace;font-size:8px;letter-spacing:.32em;text-transform:uppercase;color:#A79DCB}
   @media(max-width:760px){.primelaw{padding:8px 14px 9px}.primelaw p{font-size:10px}body{padding-bottom:66px}}
+
+  /* ===== SMOOTH UX LAYER (phone spacing, readable on every screen) ===== */
+  .crisisbar .cb-extra{white-space:nowrap}
+  @media(max-width:760px){
+    body{padding-bottom:0!important}
+    .primelaw{position:static!important;background:rgba(5,2,15,.92)!important;padding:18px 18px 22px!important;margin-top:0}
+    .crisisbar{padding:7px 12px!important;font-size:11.5px!important}
+    .crisisbar .cb-extra{display:none}
+  }
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #FFCB6B;outline-offset:3px}
 </style>
 </head>
 <body>
