@@ -52,6 +52,22 @@
   .nav nav{display:flex;gap:28px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#CBC1E8}
   .nav nav a:hover{color:var(--gold)}
   @media(max-width:900px){.nav nav{display:none}}
+  /* mobile menu */
+  .nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;
+    border:1px solid rgba(139,92,255,.5);background:rgba(139,92,255,.16);color:#F3EEFF;font-size:19px;line-height:1;cursor:pointer;transition:.25s}
+  .nav-toggle:hover{border-color:var(--cyan);color:var(--cyan)}
+  .mobile-nav{display:none;position:absolute;left:0;right:0;top:100%;z-index:59;flex-direction:column;
+    padding:10px 22px 20px;background:rgba(7,2,22,.98);border-bottom:1px solid rgba(139,92,255,.32);backdrop-filter:blur(18px);
+    box-shadow:0 24px 60px rgba(5,2,15,.55)}
+  .mobile-nav.open{display:flex}
+  .mobile-nav a{padding:14px 2px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:#DCD3F2;border-bottom:1px solid rgba(139,92,255,.16)}
+  .mobile-nav a:last-of-type{border-bottom:0}
+  .mobile-nav a:hover{color:var(--cyan)}
+  .mobile-nav .btn{margin-top:12px;justify-content:center}
+  @media(max-width:900px){.nav-toggle{display:inline-flex}}
+  .mobile-nav a.btn-primary{color:#1B0F00}
+  .nav .btn{white-space:nowrap}
+  @media(max-width:520px){.nav > .btn{display:none}}
 
   /* HERO */
   .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
@@ -328,7 +344,17 @@
       <a href="services.html">Services</a>
       <a href="index.html#give">Give</a>
     </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
     <a class="btn btn-primary" href="#apply" style="padding:12px 24px">Open the portal</a>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html#worlds">Worlds</a>
+    <a href="index.html#courses">Courses</a>
+    <a href="creator-portal.html">Creator portal</a>
+    <a href="index.html#why">Why</a>
+    <a href="services.html">Services</a>
+    <a href="index.html#give">Give</a>
+    <a class="btn btn-primary" href="#apply">Open the portal</a>
   </div>
   <div class="crisisbar">In crisis right now? <a href="tel:988">Call or text 988</a> &nbsp;·&nbsp; free, confidential, 24/7 &nbsp;·&nbsp; <a href="https://findahelpline.com" target="_blank" rel="noopener">outside the US</a></div>
 </header>
@@ -594,6 +620,16 @@
       .catch(function(){ setMsg(msg, "Connection failed. Try again in a moment.", "err"); })
       .then(function(){ btn.disabled = false; btn.textContent = label; });
   });
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('navToggle'), m=document.getElementById('mobileNav');
+  if(!b||!m) return;
+  function close(){ m.classList.remove('open'); b.setAttribute('aria-expanded','false'); b.innerHTML='&#9776;'; }
+  b.addEventListener('click',function(){ var open=m.classList.toggle('open'); b.setAttribute('aria-expanded',open?'true':'false'); b.innerHTML=open?'&times;':'&#9776;'; });
+  m.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',close); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
 </body>
