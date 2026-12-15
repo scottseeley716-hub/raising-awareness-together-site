@@ -775,6 +775,9 @@
     .primelaw p{font-size:10px;line-height:1.45}
     .primelaw span{font-size:7px;letter-spacing:.24em}
   }
+  /* laptops: the Prime Law bar slides down out of the way while it would cover the hero buttons, and comes back on scroll */
+  .primelaw{transition:transform .35s ease,opacity .35s ease}
+  .primelaw.pl-aside{transform:translateY(100%);opacity:0}
 
   /* phone layout fixes */
   html{overflow-x:clip}
@@ -1873,6 +1876,28 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
   new IntersectionObserver(function(e){ pastHero=!e[0].isIntersecting; sync(); }).observe(hero);
   var io=new IntersectionObserver(function(es){ es.forEach(function(x){ x.isIntersecting?blocked.add(x.target):blocked.delete(x.target); }); sync(); },{rootMargin:'0px 0px -30% 0px'});
   hide.forEach(function(h){ io.observe(h); });
+})();
+</script>
+<script>
+(function(){
+  var bar=document.querySelector('.primelaw'); if(!bar) return;
+  var btns=document.querySelectorAll('.hero .actions .btn'); if(!btns.length) return;
+  var queued=false;
+  function check(){
+    queued=false;
+    var cover=false;
+    if(getComputedStyle(bar).position==='fixed'){
+      var top=window.innerHeight-bar.offsetHeight;
+      for(var i=0;i<btns.length;i++){
+        var r=btns[i].getBoundingClientRect();
+        if(r.height&&r.bottom>top&&r.top<window.innerHeight){cover=true;break;}
+      }
+    }
+    bar.classList.toggle('pl-aside',cover);
+  }
+  function q(){ if(!queued){queued=true;requestAnimationFrame(check);} }
+  addEventListener('scroll',q,{passive:true}); addEventListener('resize',q); addEventListener('load',q);
+  q(); setTimeout(q,800); setTimeout(q,2000);
 })();
 </script>
 </body>
