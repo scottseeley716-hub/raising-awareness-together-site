@@ -758,26 +758,20 @@
   }
 
 
-  /* ===== the Prime Law, as a quiet background layer on every page ===== */
   /* ===== the Prime Law, carried at the foot of every page ===== */
-  body{padding-bottom:76px}
-  .primelaw{position:fixed;left:0;right:0;bottom:0;z-index:55;pointer-events:none;user-select:none;
-    display:flex;flex-direction:column;align-items:center;gap:3px;padding:11px 20px 12px;text-align:center;
-    background:linear-gradient(180deg,rgba(5,2,15,0) 0%,rgba(5,2,15,.72) 42%,rgba(5,2,15,.92) 100%);
-    backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border-top:1px solid rgba(139,92,255,.24)}
+  /* Dec 16: a band in the page flow below the footer on every screen size (phones already worked this way), so it never covers content */
+  .primelaw{position:relative;z-index:1;pointer-events:none;user-select:none;
+    display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px 20px 22px;text-align:center;
+    background:rgba(5,2,15,.92);border-top:1px solid rgba(139,92,255,.24)}
   .primelaw p{margin:0;max-width:1080px;font-family:Cinzel,Georgia,serif;font-size:clamp(10.5px,1.05vw,13.5px);
     line-height:1.5;letter-spacing:.05em;color:#E4DCFA;text-shadow:0 1px 12px rgba(5,2,15,.95)}
   .primelaw span{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:8px;letter-spacing:.32em;
     text-transform:uppercase;color:#A79DCB}
   @media(max-width:760px){
-    body{padding-bottom:66px}
-    .primelaw{padding:8px 14px 9px;gap:2px}
+    .primelaw{gap:2px}
     .primelaw p{font-size:10px;line-height:1.45}
     .primelaw span{font-size:7px;letter-spacing:.24em}
   }
-  /* laptops: the Prime Law bar slides down out of the way while it would cover the hero buttons, and comes back on scroll */
-  .primelaw{transition:transform .35s ease,opacity .35s ease}
-  .primelaw.pl-aside{transform:translateY(100%);opacity:0}
 
   /* phone layout fixes */
   html{overflow-x:clip}
@@ -1876,28 +1870,6 @@ if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoad
   new IntersectionObserver(function(e){ pastHero=!e[0].isIntersecting; sync(); }).observe(hero);
   var io=new IntersectionObserver(function(es){ es.forEach(function(x){ x.isIntersecting?blocked.add(x.target):blocked.delete(x.target); }); sync(); },{rootMargin:'0px 0px -30% 0px'});
   hide.forEach(function(h){ io.observe(h); });
-})();
-</script>
-<script>
-(function(){
-  var bar=document.querySelector('.primelaw'); if(!bar) return;
-  var btns=document.querySelectorAll('.hero .actions .btn'); if(!btns.length) return;
-  var queued=false;
-  function check(){
-    queued=false;
-    var cover=false;
-    if(getComputedStyle(bar).position==='fixed'){
-      var top=window.innerHeight-bar.offsetHeight;
-      for(var i=0;i<btns.length;i++){
-        var r=btns[i].getBoundingClientRect();
-        if(r.height&&r.bottom>top&&r.top<window.innerHeight){cover=true;break;}
-      }
-    }
-    bar.classList.toggle('pl-aside',cover);
-  }
-  function q(){ if(!queued){queued=true;requestAnimationFrame(check);} }
-  addEventListener('scroll',q,{passive:true}); addEventListener('resize',q); addEventListener('load',q);
-  q(); setTimeout(q,800); setTimeout(q,2000);
 })();
 </script>
 </body>
