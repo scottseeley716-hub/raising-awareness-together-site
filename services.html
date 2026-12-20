@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Services and Pricing | Raising Awareness Together</title>
-<meta name="description" content="Free where it heals, paid where it teaches. Twelve free programs kept free by donations, seven paid skill courses from $29, and a course-building service.">
+<meta name="description" content="Free where it heals, paid where it teaches. Twelve free programs kept free by donations, eight paid skill courses from $29, and a course-building service.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -135,7 +135,9 @@
   @media(max-width:860px){.tiers{grid-template-columns:1fr}.tiers>.tier:nth-child(3):last-child{grid-column:auto}}
   @media(min-width:1101px){.tier{padding:40px 30px}}
   @media(max-width:1100px) and (min-width:861px){.tiers:has(>.tier:nth-child(7))>.tier:nth-child(odd):last-child{grid-column:1/-1}}
-  @media(min-width:1101px){.tiers:has(>.tier:nth-child(7))>.tier:nth-child(3n+1):last-child{grid-column:1/-1}}
+  @media(min-width:1101px){.tiers:has(>.tier:nth-child(7)){grid-template-columns:repeat(6,1fr)}.tiers:has(>.tier:nth-child(7))>.tier{grid-column:span 2}
+    .tiers:has(>.tier:nth-child(7))>.tier:nth-child(3n+1):last-child{grid-column:1/-1}
+    .tiers:has(>.tier:nth-child(7))>.tier:nth-child(3n+1):nth-last-child(2),.tiers:has(>.tier:nth-child(7))>.tier:nth-child(3n+2):last-child{grid-column:span 3}}
 
   /* STORY band with islands art */
   .band{position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(139,92,255,.4);padding:70px 56px}
@@ -368,12 +370,12 @@
   <div class="wrap">
     <p class="eyebrow">Services · free to start</p>
     <h1>Free where it <span class="glow-text">heals</span>. Paid where it <span class="glow-text">teaches</span>.</h1>
-    <p class="lead">Twelve free worlds for healing and growth, kept free by the people they helped. Seven paid courses for practical skills, from $29. One service for people who have a course in them.</p>
+    <p class="lead">Twelve free worlds for healing and growth, kept free by the people they helped. Eight paid courses for practical skills, from $29. One service for people who have a course in them.</p>
     <div class="actions" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:32px">
       <a class="btn btn-primary" href="index.html#worlds">Start with the free worlds</a>
       <a class="btn btn-magic" href="#pricing">See what is paid</a>
     </div>
-    <p class="micro"><b>●</b> 12 free worlds &nbsp;·&nbsp; <b>●</b> 7 paid courses &nbsp;·&nbsp; <b>●</b> healing is never sold here</p>
+    <p class="micro"><b>●</b> 12 free worlds &nbsp;·&nbsp; <b>●</b> 8 paid courses &nbsp;·&nbsp; <b>●</b> healing is never sold here</p>
   </div>
 </section>
 
@@ -399,7 +401,7 @@
       <div class="rule-card paid">
         <p class="eyebrow">Paid, because it pays you back</p>
         <h3>Skills are $29 to $97</h3>
-        <p>Money, real estate, AI, focus, putting things off and drinking less. Seven courses, one payment each, lifetime access. Nothing about healing is ever sold here.</p>
+        <p>Money, real estate, AI, focus, putting things off, drinking less and home strength training. Eight courses, one payment each, lifetime access. Nothing about healing is ever sold here.</p>
       </div>
     </div>
   </div>
@@ -493,8 +495,8 @@
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">The paid side</p>
-      <h2>Seven courses, all about <span class="glow-text">skills</span></h2>
-      <p>Skills only: money, building, and everyday skills like focus, so they carry a price. One payment, lifetime access, all sales final, no subscription, no upsell ladder behind them.</p>
+      <h2>Eight courses, all about <span class="glow-text">skills</span></h2>
+      <p>Skills only: money, building, and everyday skills like focus and strength, so they carry a price. One payment, lifetime access, all sales final, no subscription, no upsell ladder behind them.</p>
     </div>
     <div class="tiers">
       <div class="tier vip">
@@ -586,6 +588,19 @@
           <li>One payment, lifetime access, all sales final</li>
         </ul>
         <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/take-a-break-from-alcohol" target="_top">Start your break · $29</a>
+      </div>
+      <div class="tier">
+        <p class="eyebrow" style="color:#9FE6A0">Strength</p>
+        <h3>Get Stronger at Home: A Research-Backed Beginner Strength Plan</h3>
+        <p style="color:#C6BCE4;font-size:14.5px">A 7-module beginner plan for building strength at home with no gym, based on the U.S. Physical Activity Guidelines and published research. Narrated lessons, quizzes and a fill-in handbook. General fitness education, not medical advice.</p>
+        <div class="price">$29</div>
+        <ul>
+          <li>What the U.S. guidelines ask for</li>
+          <li>How to train every major muscle group with a chair, a wall and a band</li>
+          <li>How to start low, go slow and make moves harder</li>
+          <li>One payment, lifetime access, all sales final</li>
+        </ul>
+        <a class="btn btn-magic" href="https://www.raisingawarenesstogether.com/challenge-page/get-stronger-at-home" target="_top">Start getting stronger · $29</a>
       </div>
     </div>
 
