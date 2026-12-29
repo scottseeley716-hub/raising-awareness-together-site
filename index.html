@@ -826,6 +826,22 @@
   @media(max-width:760px){.mbar{display:flex}.orbit-progress{display:none!important}footer{padding-bottom:84px}}
 
   @media (max-width:600px){.hero{padding:118px 0 64px}.hero h1{font-size:clamp(34px,10vw,46px);margin:18px 0 16px}.hero .quote{font-size:15.5px;line-height:1.5;margin-bottom:20px}.hero .pill{display:none}.hero{padding-top:96px}}
+  /* ===== VALUE CREATOR PATHS (Dec 29 2026) ===== */
+  .vc-paths{padding:84px 0 92px;position:relative;z-index:1}
+  .vc-head{max-width:760px;margin:0 auto 44px;text-align:center}
+  .vc-head .eyebrow{color:#9C93C4}
+  .vc-head h2{font-size:clamp(30px,4.4vw,52px);margin:14px 0 16px;color:#FBF8FF}
+  .vc-head p{color:#C9C0E8;font-size:16px;line-height:1.75}
+  .vc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .vc-card{display:flex;flex-direction:column;gap:14px;padding:32px 28px;border-radius:22px;background:rgba(18,10,46,.78);border:1px solid rgba(139,92,255,.34);backdrop-filter:blur(6px);box-shadow:0 22px 60px rgba(0,0,0,.4)}
+  .vc-card h3{font-size:clamp(22px,2.2vw,27px);color:#FBF8FF;line-height:1.2}
+  .vc-card p{color:#C9C0E8;font-size:15px;line-height:1.7}
+  .vc-card .vc-eyebrow{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+  .vc-card .btn{margin-top:auto;justify-content:center;text-align:center}
+  .vc-link{align-self:center;font-size:14px;color:var(--cyan);text-decoration:underline;text-underline-offset:3px;padding:6px 4px}
+  .vc-link:hover{color:#fff}
+  @media(max-width:980px){.vc-grid{grid-template-columns:1fr;max-width:620px;margin:0 auto}.vc-paths{padding:64px 0 72px}.vc-card .btn{margin-top:8px}}
+  @media(max-width:600px){.vc-card{padding:26px 20px}.vc-head{margin-bottom:30px}}
 </style>
 </head>
 <body>
@@ -869,15 +885,48 @@
   <div class="g g-right"><img src="images/cosmos-ringed.jpg" alt="A meditator on a rock facing a ringed planet"></div>
   <div class="wrap">
     <div class="hero-copy">
-      <p class="pill">🪐 Founded from the heart · Built for humanity</p>
-      <h1>Free courses for life's hardest seasons</h1>
-      <p class="quote">Short, research-based courses on stress, grief, anger, addiction, abuse, purpose, sleep and habits. <span class="hl">Free to start tonight.</span> When you're ready to build, skill courses on AI, money, rental property and more start at $29.</p>
+      <p class="pill">🪐 For every age · Founded from the heart</p>
+      <h1>Become a value creator in the AI era</h1>
+      <p class="quote">Learn to spot problems people care about, solve them, and let AI save you time along the way. <span class="hl">Start free tonight</span> with short, research-based courses on stress, grief, anger, addiction, abuse, purpose, sleep and habits. When you're ready to build, skill courses on AI, money, rental property and more start at $29.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#worlds" data-cta="hero-free-courses">🚀 Start a free course</a>
         <a class="btn btn-magic" href="#courses" data-cta="hero-skill-courses">See skill courses</a>
       </div>
       <p class="micro">Free to walk in · 12 worlds open tonight · healing is never sold here</p>
       <p class="facts"><span>12 free courses</span><span>Skill courses from $29</span><span>Lifetime access</span><span>Card, PayPal or Klarna</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE CREATOR PATHS (Dec 29 2026) -->
+<section class="vc-paths" id="paths">
+  <div class="wrap">
+    <div class="vc-head">
+      <p class="eyebrow">One promise, every age</p>
+      <h2>Three ways to <span class="glow-text">create value</span></h2>
+      <p>Raising Awareness Together teaches people of every age to think for themselves, spot real problems and create value for others, honestly and by choice, never by force. Get steady first, find what matters to you, then learn the skills that let you build.</p>
+    </div>
+    <div class="vc-grid">
+      <article class="vc-card">
+        <p class="vc-eyebrow">For kids and families</p>
+        <h3>The Value Creators</h3>
+        <p>Our free cartoon for ages 6 to 9. Five kids and one secret lab follow six steps for making things better for the people around them: look, learn, dream, build, share and grow.</p>
+        <a class="btn btn-primary" href="https://www.raisingawarenesstogether.com/post/watch-the-great-lunch-rescue-the-value-creators-episode-1" target="_top" data-cta="paths-kids">Watch Episode 1 free</a>
+      </article>
+      <article class="vc-card">
+        <p class="vc-eyebrow">For adults</p>
+        <h3>Build with AI</h3>
+        <p>Use AI as a helper for real work. Start with everyday tasks in AI for Everyday Life ($29), or set up automations for a small business in The AI-Driven Business ($97). Money and rental property courses sit right beside them.</p>
+        <a class="btn btn-primary" href="#courses" data-cta="paths-adults">See skill courses</a>
+        <a class="vc-link" href="#welcome" data-cta="paths-ai-guide">Or get the free AI guide first</a>
+      </article>
+      <article class="vc-card">
+        <p class="vc-eyebrow">The Awakening</p>
+        <h3>Find what you are here to build</h3>
+        <p>Creating value starts with knowing what matters to you. Find Your Purpose is a free, research-based course on your values and strengths, and the other free worlds help you get steady first.</p>
+        <a class="btn btn-primary" href="https://www.raisingawarenesstogether.com/challenge-page/find-your-purpose" target="_top" data-cta="paths-awakening">Find your purpose free</a>
+        <a class="vc-link" href="#worlds" data-cta="paths-worlds">See all free worlds</a>
+      </article>
     </div>
   </div>
 </section>
